@@ -92,7 +92,7 @@ A little index of my coursework, lab activities, and practice files.
 
 Feel free to connect, share book recs, or say hi!
 
-[![Email](https://img.shields.io/badge/Email-D4A373?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramoscc@students.nu-clark.edu.ph)
+[![Email](https://img.shields.io/badge/Email-D4A373?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarmientopt@students.nu-clark.edu.ph)
 [![GitHub](https://img.shields.io/badge/GitHub-9CAF88?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lobusp)
 
 <br><br>
