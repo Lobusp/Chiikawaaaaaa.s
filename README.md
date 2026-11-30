@@ -22,9 +22,9 @@
 
 Hi there! I'm **Prince**, a first-year **BS Information Technology (Web Development)** student who loves gaming, reading comics, watching Kdrama and learning different kind of codings.
 
-- 🌱 **Learning:** HTML, CSS, JavaScript & fundamentals
+- 🌱 **Learning:** Mostly Java & fundamentals
 - 💻 **Focus:** Frontend design, responsive layouts & clean code
-- 📚 **Cozy corner:** Books, journaling, iced coffee & Snoopy (`੯‧̀͡⬮`)
+- 📚 **Hobbies:** Books, journaling, iced coffee & Snoopy (`੯‧̀͡⬮`)
 - 🤝 **Status:** Open to study buddies & beginner-friendly collabs!
 
 </td>
