@@ -97,12 +97,7 @@ Feel free to connect, share book recs, or say hi!
 
 <br><br>
 
-`📖 Chapter 1: Learning the basics — updated regularly.`
-
-**੯‧̀͡⬮**
 
 </div>
-## Currently
+<img width="1600" height="900" alt="wow" src="https://github.com/user-attachments/assets/5147f613-38cd-47fa-bbb8-053bd96fcbf0" />
 
-- Building [current project or learning goal].
-- Open to [freelance work / internships / collaboration / feedback].
