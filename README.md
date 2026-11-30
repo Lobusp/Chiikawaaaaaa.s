@@ -99,5 +99,6 @@ Feel free to connect, share book recs, or say hi!
 
 
 </div>
-<img width="100%" height="158" alt="wow" src="https://github.com/user-attachments/assets/5147f613-38cd-47fa-bbb8-053bd96fcbf0" />
+<img width="100%" height="167" alt="Screenshot 2026-12-01 073801" src="https://github.com/user-attachments/assets/472ba6c4-0f38-45ad-975a-9c7b265a070b" />
+
 
