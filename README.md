@@ -4,7 +4,7 @@
 
 <h1>Kamusta! I am Prince Hennesy Sarmiento 👒ˊ˗</h1>
 
-<p><i>"A freshly opened notebook filled with beginner experiments, class exercises, and small steps toward becoming a better developer."</i></p>
+<p><i>“Life was like a box of chocolates. You never know what you’re gonna get.” — Forrest Gump</i></p>
 
 ![BSIT](https://img.shields.io/badge/BSIT_1st_Year-9CAF88?style=flat-square)
 ![Web Dev](https://img.shields.io/badge/Web_Development-D4A373?style=flat-square)
