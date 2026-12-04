@@ -59,7 +59,7 @@ A little index of my coursework, lab activities, and practice files.
 | Task | Topic / Description | Status | Link |
 | :--- | :--- | :---: | :---: |
 | **Lab Task 01** | Basic HTML structure & semantic page layout | ![Done](https://img.shields.io/badge/Done-9CAF88?style=flat-square) | [View](YOUR_LINK_HERE) |
-| **Lab Task 02** | CSS styling, typography & color palettes | ![Done](https://img.shields.io/badge/Done-9CAF88?style=flat-square) | [View](YOUR_LINK_HERE) |
+| **Lab Task 02** | Midterm Task: Using 3 and 2 Dimensions Array | ![Done](https://img.shields.io/badge/Done-9CAF88?style=flat-square) | [View](https://github.com/Lobusp/Chiikawaaaaaa.s/tree/main/Midterm%20Output/Midterm%20Task%202) |
 | **Lab Task 03** | *To be announced* | ![Soon](https://img.shields.io/badge/Soon-E6CCB2?style=flat-square) | — |
 
 </details>
