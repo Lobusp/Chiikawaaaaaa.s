@@ -20,12 +20,12 @@
 
 ### ☕ ABOUT ME
 
-Hi there! I'm **Prince**, a first-year **BS Information Technology (Web Development)** student who loves gaming, reading comics, watching Kdrama and learning different kind of codings.
+Hi there! I'm **Prince**, a first-year **BS Information Technology** student who loves playing games, watching anime, going on nature trips by car and motorcycle, and spending time with friends.
 
-- 🌱 **Learning:** Mostly Java & fundamentals
-- 💻 **Focus:** Frontend design, responsive layouts & clean code
-- 📚 **Hobbies:** Books, journaling, iced coffee & Snoopy (`੯‧̀͡⬮`)
-- 🤝 **Status:** Open to study buddies & beginner-friendly collabs!
+- 🌱 **Learning:** Mostly Java & programming fundamentals
+- 💻 **Focus:** Core IT concepts, problem-solving & clean code
+- 📚 **Hobbies:** Gaming, anime, car & motorcycle nature trips, and hanging out with friends
+- 🤝 **Status:** Single
 
 </td>
 <td width="42%" valign="top">
@@ -90,7 +90,7 @@ A little index of my coursework, lab activities, and practice files.
 
 ### ✉️ LEAVE A NOTE
 
-Feel free to connect, share book recs, or say hi!
+Always down to talk games, anime, or road trips—feel free to connect or say hi!
 
 [![Email](https://img.shields.io/badge/Email-D4A373?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarmientopt@students.nu-clark.edu.ph)
 [![GitHub](https://img.shields.io/badge/GitHub-9CAF88?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lobusp)
